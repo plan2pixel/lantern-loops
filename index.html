@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a1640" />
+    <title>Lantern Loops</title>
+    <meta name="description" content="Turn the tiles to join every string of lights. A calm puzzle that never runs out." />
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="cv" aria-label="Lantern board. Tap a tile to turn it."></canvas>
+
+    <header id="hud" class="hud" hidden>
+      <button type="button" id="btn-menu" class="icon" aria-label="Menu">☰</button>
+      <div class="mid"><p id="h-title" class="h-title"></p><p id="h-taps" class="h-taps"></p></div>
+      <button type="button" class="icon mute" aria-label="Sound on">🔊</button>
+      <button type="button" id="btn-pause" class="icon" aria-label="Pause">❚❚</button>
+    </header>
+
+    <section id="start" class="overlay">
+      <div class="card">
+        <p class="glow-title">Lantern Loops</p>
+        <p class="sub">Tap a tile to turn it. Join every string so nothing hangs loose, and the night market lights up.</p>
+        <button type="button" id="btn-play" class="btn primary">Play <small id="next-note"></small></button>
+        <button type="button" id="btn-daily" class="btn">Daily Loop <small id="daily-note"></small></button>
+        <p class="tiny">No timer. No way to lose. Boards grow from 4×4 to 10×10.</p>
+        <button type="button" class="icon mute corner" aria-label="Sound on">🔊</button>
+      </div>
+    </section>
+
+    <section id="pause" class="overlay" hidden>
+      <div class="card small">
+        <p class="glow-title small">Paused</p>
+        <button type="button" id="btn-resume" class="btn primary">Carry on</button>
+        <button type="button" id="btn-restart" class="btn">Scramble again</button>
+        <button type="button" id="btn-quit" class="btn ghost">Main menu</button>
+      </div>
+    </section>
+
+    <section id="win" class="overlay clear" hidden>
+      <div class="card">
+        <p class="kicker" id="w-kicker">All lit up</p>
+        <p class="glow-title small" id="w-title"></p>
+        <p class="stars" id="w-stars"></p>
+        <dl class="stats">
+          <div><dt>Taps</dt><dd id="w-taps"></dd></div>
+          <div><dt>Fewest</dt><dd id="w-par"></dd></div>
+          <div><dt id="w-extra-label">Solved</dt><dd id="w-extra"></dd></div>
+        </dl>
+        <button type="button" id="btn-next" class="btn primary">Next lantern</button>
+        <button type="button" id="btn-again" class="btn">Play again</button>
+        <button type="button" id="btn-home" class="btn ghost">Main menu</button>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "lantern-loops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn the tiles to join every string of lights. A calm puzzle that never runs out. Made for Tinkerbin.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
